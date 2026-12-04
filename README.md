@@ -26,6 +26,7 @@
 
 | 日期 / Date | 核心主题 / Highlights | 原文链接 / Read |
 | :---: | :--- | :---: |
+| `2026-12-04` | IAB AI 归因信号流失 · 欧盟 AI 水印合规到期 · Omnicom AI 微短剧 · Google Three-Live | [阅读本期 ↗](./digests/2026/2026-12-04.md) |
 | `2026-12-03` | Agentic 创意工作流 · DAIVID 多资产情绪评估 · Kling AI Dolby Vision · Three.js 体验中心转型 | [阅读本期 ↗](./digests/2026/2026-12-03.md) |
 
 ---
