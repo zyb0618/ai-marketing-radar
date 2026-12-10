@@ -26,6 +26,7 @@
 
 | 日期 / Date | 核心主题 / Highlights | 原文链接 / Read |
 | :---: | :--- | :---: |
+| `2026-12-10` | OpenAI 30 万美元广告抵扣 · Optimizely MAI 降本 15 倍 · 英国 CMA 查 Meta WhatsApp AI · NeurIPS / NVIDIA Cosmos · ComfyUI v0.47 / HappyWan · Griflan Labs & Continuance | [阅读本期 ↗](./digests/2026/2026-12-10.md) |
 | `2026-12-07` | Zeta 7.25 亿收购 Tealium · Cyber Week AI 撬动 775 亿 · GSC 上线 AI 点击 · NeurIPS 2026 / AEON 4DGS · NRTA AI 微短剧新规 · Monet 100 | [阅读本期 ↗](./digests/2026/2026-12-07.md) |
 | `2026-12-05` | YouTube 探讨开放第三方 DSP · B2A 营销转向 · ABot-World-0.5 · Epoch AI 54% 辨识率 · Garcy Studio | [阅读本期 ↗](./digests/2026/2026-12-05.md) |
 | `2026-12-04` | IAB AI 归因信号流失 · 欧盟 AI 水印合规到期 · Omnicom AI 微短剧 · Google Three-Live | [阅读本期 ↗](./digests/2026/2026-12-04.md) |
