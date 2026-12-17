@@ -26,6 +26,7 @@
 
 | 日期 / Date | 核心主题 / Highlights | 原文链接 / Read |
 | :---: | :--- | :---: |
+| `2026-12-17` | AppLovin 15 亿要约收购 Criteo · TelevisaUnivision Vista · 字节 Seedance 2.6 · PixVerse V7 登顶榜首 · Awwwards No Mercy Michel · Three.js r188 HTMLTexture | [阅读本期 ↗](./digests/2026/2026-12-17.md) |
 | `2026-12-16` | Kling 4.5 Preview · PixVerse V7 · ComfyUI v0.49.0 · 代理商费用 19.2% 新低 · Google AI Max 透明化 · Awwwards SOTD 双奖 | [阅读本期 ↗](./digests/2026/2026-12-16.md) |
 | `2026-12-11` | YouTube UCP 站内结账 · Google AI 搜索广告试点 · Meta Muse 七大连接器 · Microsoft GEO 新框架 · ComfyUI v0.48.0 · Awwwards SOTD Monument | [阅读本期 ↗](./digests/2026/2026-12-11.md) |
 | `2026-12-10` | OpenAI 30 万美元广告抵扣 · Optimizely MAI 降本 15 倍 · 英国 CMA 查 Meta WhatsApp AI · NeurIPS / NVIDIA Cosmos · ComfyUI v0.47 / HappyWan · Griflan Labs & Continuance | [阅读本期 ↗](./digests/2026/2026-12-10.md) |
